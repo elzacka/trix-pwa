@@ -21,15 +21,15 @@
     "yaml": "2.9.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "1.65.1",
-    "@sveltejs/vite-plugin-svelte": "7.3.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
+    "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@types/mdast": "4.0.4",
-    "@types/node": "26.6.6",
-    "svelte-check": "4.7.8",
+    "@types/node": "26.6.11",
+    "svelte-check": "4.7.9",
     "typescript": "6.0.3",
-    "vite": "8.3.8",
+    "vite": "8.4.1",
     "vite-plugin-pwa": "2.0.0",
-    "vitest": "5.1.0"
+    "vitest": "5.1.2"
   }
 }
